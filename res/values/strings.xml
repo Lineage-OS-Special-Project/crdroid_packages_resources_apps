@@ -87,6 +87,8 @@
     <string name="omnijaws_theme_system">Follow system</string>
     <string name="omnijaws_theme_light">Light</string>
     <string name="omnijaws_theme_dark">Dark</string>
+    <string name="omnijaws_icons_dark">Dark icons</string>
+    <string name="omnijaws_icons_light">Light icons</string>
 
     <!-- OWM / Pirate Weather / Visual Crossing API -->
     <string name="omnijaws_owm_key">Custom OWM key</string>

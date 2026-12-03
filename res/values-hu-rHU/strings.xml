@@ -55,7 +55,7 @@
     <string name="omnijaws_notify_ongoing_summary">Jelenítse meg az aktuális időjárást az értesítési sávban</string>
     <string name="omnijaws_channel_forecast">Napi előrejelzés</string>
     <string name="omnijaws_channel_ongoing">Aktuális időjárás</string>
-    <string name="omnijaws_notification_precip_chance"><xliff:g id="percent" example="40">%1$d</xliff:g>% a csapadék valószínűsége</string>
+    <string name="omnijaws_notification_precip_chance"><xliff:g id="percent" example="40">%1$d</xliff:g>%% a csapadék valószínűsége</string>
     <string name="omnijaws_enable_title">Engedélyezés</string>
     <string name="omnijaws_provider_title">Időjárás szolgáltató</string>
     <string name="omnijaws_units_title">Egység</string>

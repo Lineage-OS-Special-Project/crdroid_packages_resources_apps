@@ -560,6 +560,8 @@
     <string name="matlog_toast_invalid_level">Неверное имя уровня: %s</string>
     <plurals name="matlog_toast_log_truncated">
         <item quantity="one">Журнал слишком большой; показывается <xliff:g example="1" id="lines">%1$d</xliff:g> последняя строка.</item>
+        <item quantity="few">Журнал слишком большой; показываются последние <xliff:g example="1" id="lines">%1$d</xliff:g> строк.</item>
+        <item quantity="many">Журнал слишком большой; показываются последние <xliff:g example="1" id="lines">%1$d</xliff:g> строк.</item>
         <item quantity="other">Журнал слишком большой; показываются последние <xliff:g example="1" id="lines">%1$d</xliff:g> строк.</item>
     </plurals>
     <string name="matlog_unable_to_save_log">Не удалось сохранить журнал</string>
@@ -613,10 +615,10 @@
     <string name="matlog_exception_count">×%1$d</string>
     <string name="matlog_exception_seen">Просмотрено %1$d раз · первый %2$s · последний %3$s</string>
     <string name="matlog_exception_tag">Тэг: %1$s</string>
-    <string name="matlog_exception_muted">Отключено</string>
+    <string name="matlog_exception_muted">Заглушено</string>
     <string name="matlog_exception_show_in_log">Показать в журнале</string>
-    <string name="matlog_exception_mute">Отключить</string>
-    <string name="matlog_exception_unmute">Включить</string>
+    <string name="matlog_exception_mute">Заглушить</string>
+    <string name="matlog_exception_unmute">Разблокировать</string>
     <string name="matlog_exception_exclude_tag">Исключеить тэг</string>
     <string name="matlog_exception_share_subject">Исключение в %1$s</string>
     <string name="matlog_pref_denial_monitor_title">Отслеживать запреты SELinux в фоне</string>
@@ -660,6 +662,8 @@
     <string name="matlog_filters_import">Импорт</string>
     <plurals name="matlog_filters_imported">
         <item quantity="one">%1$d фильтр импортирован</item>
+        <item quantity="few">%1$d фильтра импортировано</item>
+        <item quantity="many">%1$d фильтров импортировано</item>
         <item quantity="other">%1$d фильтров импортировано</item>
     </plurals>
     <string name="matlog_filters_import_failed">Не удалось импортировать фильтры</string>
@@ -676,6 +680,8 @@
     <string name="matlog_extended_copy">Расширенная копия</string>
     <plurals name="matlog_selected_count">
         <item quantity="one">%1$d выбрано</item>
+        <item quantity="few">%1$d выбрано</item>
+        <item quantity="many">%1$d выбрано</item>
         <item quantity="other">%1$d выбрано</item>
     </plurals>
     <string name="matlog_copy_too_large">Слишком много текста для копирования — воспользуйтесь функцией «Поделиться»</string>
@@ -712,7 +718,7 @@
     <string name="matlog_search_regex">Регулярное выражение</string>
     <string name="matlog_search_position">%1$d/%2$d</string>
     <string name="matlog_search_invalid">Неверное регулярное выражение</string>
-    <string name="matlog_copy_field_line">Вся линия</string>
+    <string name="matlog_copy_field_line">Вся строка</string>
     <string name="matlog_copy_field_message">Сообщение</string>
     <string name="matlog_filter_from_line_include">Добавить фильтр включения</string>
     <string name="matlog_filter_from_line_exclude">Добавить фильтр исключения</string>
@@ -738,10 +744,14 @@
     <string name="matlog_saved_logs_delete_one">Удалить %1$s?</string>
     <plurals name="matlog_saved_logs_delete_many">
         <item quantity="one">Удать %1$d журнал?</item>
+        <item quantity="few">Удалить %1$d журнала(ов)?</item>
+        <item quantity="many">Удалить %1$d журнала(ов)?</item>
         <item quantity="other">Удалить %1$d журнала(ов)?</item>
     </plurals>
     <plurals name="matlog_saved_logs_lines">
         <item quantity="one">%1$d строка</item>
+        <item quantity="few">%1$d строк</item>
+        <item quantity="many">%1$d строк</item>
         <item quantity="other">%1$d строк</item>
     </plurals>
     <string name="matlog_saved_logs_sort">Сортировка</string>
@@ -771,7 +781,7 @@
     <string name="matlog_scroll_to_top">Прокрутить вверх</string>
     <string name="matlog_scroll_to_bottom">Прокрутить вниз</string>
     <string name="matlog_search_by_item">%1$s: %2$s</string>
-    <string name="matlog_search_hint_log">Поиск журналов</string>
+    <string name="matlog_search_hint_log">Поиск в журнале</string>
     <string name="matlog_search_hint_kernel">Поиск журнала ядра</string>
     <string name="matlog_search_hint_file">Поиск %1$s</string>
 </resources>

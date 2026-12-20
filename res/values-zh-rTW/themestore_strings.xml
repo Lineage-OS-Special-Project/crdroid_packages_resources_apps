@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-FileCopyrightText: Lineage OS Special Project (LOSP)
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
@@ -130,7 +130,7 @@
     <plurals name="themestore_emoji_apps_done">
         <item quantity="other">已取代應用程式資料中的 %1$d 個 Emoji 字型。使用可下載 Emoji 的應用程式現在會回退到系統 Emoji。</item>
     </plurals>
-    <string name="themestore_emoji_footer">Emoji 樣式從 crDroid 的主題儲存庫下載並保留在裝置上，因此你可以在它們之間切換而無需再次下載。你也可以新增自己的最多 128 MB 的 .ttf emoji 字型，例如來自 emoji Magisk 模組（system/fonts/NotoColorEmoji.ttf）。字型缺少的任何 emoji 仍然來自系統 emoji。</string>
+    <string name="themestore_emoji_footer">Emoji 樣式從 LOSP 的主題儲存庫下載並保留在裝置上，因此你可以在它們之間切換而無需再次下載。你也可以新增自己的最多 128 MB 的 .ttf emoji 字型，例如來自 emoji Magisk 模組（system/fonts/NotoColorEmoji.ttf）。字型缺少的任何 emoji 仍然來自系統 emoji。</string>
     <string name="themestore_emoji_error_title">無法變更 Emoji</string>
     <string name="themestore_emoji_error_invalid_file">此檔案不是系統可用的 emoji 字型。請選擇最多 128 MB 且包含彩色 emoji 的 .ttf 字型。</string>
     <string name="themestore_emoji_error_not_installed">請先安裝自訂 Emoji 字型。</string>

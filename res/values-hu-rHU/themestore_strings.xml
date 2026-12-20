@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-FileCopyrightText: Lineage OS Special Project (LOSP)
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
@@ -132,7 +132,7 @@
         <item quantity="one">%1$d emoji-készlet lecserélve az alkalmazás-adatokban. A letölthető hangulatjeleket használó alkalmazások mostantól a rendszer hangulatjeleire váltanak vissza. </item>
         <item quantity="other">%1$d emoji-készlet lecserélve az alkalmazás-adatokban. A letölthető hangulatjeleket használó alkalmazások mostantól a rendszer hangulatjeleire váltanak vissza. </item>
     </plurals>
-    <string name="themestore_emoji_footer">Az emojistílusok a crDroid tématárából töltődnek le, és az eszközön tárolódnak, így újbóli letöltés nélkül válthat közöttük. Lehetősége van saját, legfeljebb 128 MB méretű .ttf formátumú emojibetűtípus hozzáadására is – például egy emojikat tartalmazó Magisk-modulból (system/fonts/NotoColorEmoji.ttf). Ha egy betűtípusból hiányoznak bizonyos emojik, azok a rendszer alapértelmezett emojikészletéből jelennek meg.</string>
+    <string name="themestore_emoji_footer">Az emojistílusok a LOSP tématárából töltődnek le, és az eszközön tárolódnak, így újbóli letöltés nélkül válthat közöttük. Lehetősége van saját, legfeljebb 128 MB méretű .ttf formátumú emojibetűtípus hozzáadására is – például egy emojikat tartalmazó Magisk-modulból (system/fonts/NotoColorEmoji.ttf). Ha egy betűtípusból hiányoznak bizonyos emojik, azok a rendszer alapértelmezett emojikészletéből jelennek meg.</string>
     <string name="themestore_emoji_error_title">Nem cserélhetőle az emoji</string>
     <string name="themestore_emoji_error_invalid_file">Ez a fájl nem olyan emoji-típus, amelyet a rendszer használni tudna. Válasszon egy legfeljebb 128 MB méretű, színes hangulatjeleket tartalmazó .ttf betűtípust.</string>
     <string name="themestore_emoji_error_not_installed">Előbb telepítsen egy egyéni emoji-csomagot.</string>

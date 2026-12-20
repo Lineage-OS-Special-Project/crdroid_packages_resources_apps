@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-FileCopyrightText: Lineage OS Special Project (LOSP)
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
@@ -134,7 +134,7 @@
         <item quantity="few">Înlocuiește fontul %1$d emoji în datele aplicației. Aplicațiile care utilizează emoji descărcabile se întorc acum la emoji-ul sistemului.</item>
         <item quantity="other">Înlocuiește fonturile %1$d emoji în datele aplicației. Aplicațiile care folosesc emoji descărcabile se întorc acum la emoji-ul sistemului.</item>
     </plurals>
-    <string name="themestore_emoji_footer">Modurile emoji sunt descărcate din depozitul de teme crDroid și păstrate pe dispozitiv, astfel încât să puteți trece între ele fără a descărca din nou. Poți de asemenea să adaugi al tău. font tf emoji de până la 128 MB, de exemplu dintr-un modul emoji Magisk (sistem/fonts/NotoColorEmoji. tf). Orice font lipseşte din emoji-ul sistemului.</string>
+    <string name="themestore_emoji_footer">Modurile emoji sunt descărcate din depozitul de teme LOSP și păstrate pe dispozitiv, astfel încât să puteți trece între ele fără a descărca din nou. Poți de asemenea să adaugi al tău. font tf emoji de până la 128 MB, de exemplu dintr-un modul emoji Magisk (sistem/fonts/NotoColorEmoji. tf). Orice font lipseşte din emoji-ul sistemului.</string>
     <string name="themestore_emoji_error_title">Nu s-a putut schimba emoji-ul</string>
     <string name="themestore_emoji_error_invalid_file">Acest fișier nu este un font emoji pe care îl poate folosi sistemul. Alegeți un font .ttf de până la 128 MB care conține culori emoji.</string>
     <string name="themestore_emoji_error_not_installed">Instalați mai întâi un font personalizat pentru emoji-uri.</string>

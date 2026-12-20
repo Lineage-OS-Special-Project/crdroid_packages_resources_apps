@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-FileCopyrightText: Lineage OS Special Project (LOSP)
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
@@ -118,7 +118,7 @@
         <item quantity="many">W danych aplikacji zastąpiono czcionek emotikonów %1$d. Aplikacje korzystające z emotikonów do pobrania będą teraz wyświetlać emotikony systemowe.</item>
         <item quantity="other">W danych aplikacji zastąpiono czcionek emotikonów %1$d. Aplikacje korzystające z emotikonów do pobrania będą teraz wyświetlać emotikony systemowe.</item>
     </plurals>
-    <string name="themestore_emoji_footer">Style emotikonów są pobierane z repozytorium motywów crDroid i zapisywane na urządzeniu, dzięki czemu można przełączać się między nimi bez konieczności ponownego pobierania. Można również dodawać własną czcionkę emotikonów w formacie .ttf o rozmiarze do 128 MB, na przykład z modułu Magisk dla emotikonów (system/fonts/NotoColorEmoji.ttf). Emotikony, których brakuje w czcionce, nadal pochodzą z zestawu systemowego.</string>
+    <string name="themestore_emoji_footer">Style emotikonów są pobierane z repozytorium motywów LOSP i zapisywane na urządzeniu, dzięki czemu można przełączać się między nimi bez konieczności ponownego pobierania. Można również dodawać własną czcionkę emotikonów w formacie .ttf o rozmiarze do 128 MB, na przykład z modułu Magisk dla emotikonów (system/fonts/NotoColorEmoji.ttf). Emotikony, których brakuje w czcionce, nadal pochodzą z zestawu systemowego.</string>
     <string name="themestore_emoji_error_title">Nie można zmienić emotikony</string>
     <string name="themestore_emoji_error_invalid_file">Ten plik nie jest czcionką emotikony, z której może korzystać system. Wybierz czcionkę w formacie .ttf o rozmiarze nieprzekraczającym 128 MB, zawierającą kolorowe emotikony.</string>
     <string name="themestore_emoji_error_not_installed">Zainstaluj najpierw własną czcionkę emotikon.</string>

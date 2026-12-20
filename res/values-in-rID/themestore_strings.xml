@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-FileCopyrightText: Lineage OS Special Project (LOSP)
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
@@ -112,7 +112,7 @@
     <plurals name="themestore_emoji_apps_done">
         <item quantity="other">Replaced %1$d emoji fonts in app data. Apps that use downloadable emoji now fall back to the system emoji.</item>
     </plurals>
-    <string name="themestore_emoji_footer">Gaya emoji diunduh dari repositori tema crDroid dan disimpan di perangkat sehingga Anda dapat beralih di antaranya tanpa mengunduh ulang. Anda juga dapat menambahkan font emoji .ttf sendiri dengan ukuran maksimal 128 MB, misalnya dari modul emoji Magisk (system/fonts/NotoColorEmoji.ttf).</string>
+    <string name="themestore_emoji_footer">Gaya emoji diunduh dari repositori tema LOSP dan disimpan di perangkat sehingga Anda dapat beralih di antaranya tanpa mengunduh ulang. Anda juga dapat menambahkan font emoji .ttf sendiri dengan ukuran maksimal 128 MB, misalnya dari modul emoji Magisk (system/fonts/NotoColorEmoji.ttf).</string>
     <string name="themestore_emoji_error_title">Tidak dapat mengubah emoji</string>
     <string name="themestore_emoji_error_invalid_file">File ini bukan font emoji yang dapat digunakan sistem. Pilih font .ttf berukuran maksimal 128 MB yang berisi emoji berwarna.</string>
     <string name="themestore_emoji_error_not_installed">Pasang font emoji kustom terlebih dahulu.</string>

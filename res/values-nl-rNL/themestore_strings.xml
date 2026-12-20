@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-FileCopyrightText: Lineage OS Special Project (LOSP)
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
@@ -114,7 +114,7 @@
         <item quantity="one">Vervangen %1$d emoji lettertype in app data. Apps die downloadbare emoji gebruiken, vallen nu terug op de emoji van het systeem.</item>
         <item quantity="other">Vervangen %1$d emoji lettertypen in app data. Apps die downloadbare emoji gebruiken, vallen nu terug op de emoji van het systeem.</item>
     </plurals>
-    <string name="themestore_emoji_footer">Emoji stijlen worden gedownload van crDroid\'s thema repository en op het apparaat bewaard, zodat je kan schakelen tussen deze stijlen zonder opnieuw te downloaden. U kunt ook uw eigen toevoegen . tf emoji lettertype van maximaal 128 MB, bijvoorbeeld van een emoji Magisk module (system/fonts/NotoColorEmoji. tf). Elke emoji die een lettertype bevat komt nog steeds niet uit de systeem emoji.</string>
+    <string name="themestore_emoji_footer">Emoji stijlen worden gedownload van LOSP\'s thema repository en op het apparaat bewaard, zodat je kan schakelen tussen deze stijlen zonder opnieuw te downloaden. U kunt ook uw eigen toevoegen . tf emoji lettertype van maximaal 128 MB, bijvoorbeeld van een emoji Magisk module (system/fonts/NotoColorEmoji. tf). Elke emoji die een lettertype bevat komt nog steeds niet uit de systeem emoji.</string>
     <string name="themestore_emoji_error_title">Kan de emoji niet wijzigen</string>
     <string name="themestore_emoji_error_invalid_file">Dit bestand is geen emoji lettertype dat het systeem kan gebruiken. Kies een .ttf lettertype van maximaal 128 MB dat kleuremoji bevat.</string>
     <string name="themestore_emoji_error_not_installed">Installeer eerst een eigen emoji lettertype.</string>

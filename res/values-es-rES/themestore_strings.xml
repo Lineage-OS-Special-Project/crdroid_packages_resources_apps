@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-FileCopyrightText: Lineage OS Special Project (LOSP)
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
@@ -114,7 +114,7 @@
         <item quantity="one">Se reemplazó %1$d fuente de emojis en los datos de las aplicaciones. Las aplicaciones que utilizan emojis descargables ahora utilizan los emojis del sistema.</item>
         <item quantity="other">Se reemplazaron %1$d fuentes de emojis en los datos de las aplicaciones. Las aplicaciones que utilizan emojis descargables ahora utilizan los emojis del sistema.</item>
     </plurals>
-    <string name="themestore_emoji_footer">Los estilos de emojis se descargan del repositorio de temas de crDroid y se guardan en el dispositivo, por lo que puede cambiar entre ellos sin tener que volver a descargarlos. También puede añadir su propia fuente de emojis .ttf de hasta 128 MB, por ejemplo, desde un módulo de emojis de Magisk (system/fonts/NotoColorEmoji.ttf). Los emojis que no estén disponibles en una fuente seguirán utilizando los del sistema.</string>
+    <string name="themestore_emoji_footer">Los estilos de emojis se descargan del repositorio de temas de LOSP y se guardan en el dispositivo, por lo que puede cambiar entre ellos sin tener que volver a descargarlos. También puede añadir su propia fuente de emojis .ttf de hasta 128 MB, por ejemplo, desde un módulo de emojis de Magisk (system/fonts/NotoColorEmoji.ttf). Los emojis que no estén disponibles en una fuente seguirán utilizando los del sistema.</string>
     <string name="themestore_emoji_error_title">No se pudo cambiar los emojis</string>
     <string name="themestore_emoji_error_invalid_file">Este archivo no es una fuente de emojis compatible con el sistema. Seleccione una fuente .ttf de hasta 128 MB que contenga emojis a color.</string>
     <string name="themestore_emoji_error_not_installed">Instale primero una fuente de emojis personalizada.</string>
